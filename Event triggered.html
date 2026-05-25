@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Hobbies</title>
+</head>
+<body>
+
+  <!-- Buttons for each hobby -->
+  <button onclick="showSwimmingHobby()">Swimming</button>
+  <button onclick="showReadingHobby()">Reading</button>
+  <button onclick="showArtsAndCraftsHobby()">Arts and Crafts</button>
+  <button onclick="showWateringPlantsHobby()">Watering Plants</button>
+  <button onclick="showInstrumentalMusicHobby()">Instrumental Music</button>
+
+  <!-- Swimming Hobby Details -->
+  <div id="swimming-hobby-details" class="hobby-item" style="display: none;">
+    <img src="image copy 7.png" alt="Swimming">
+    <p><strong>Swimming</strong></p>
+    <p>I love swimming laps and playing in the pool!</p>
+  </div>
+
+  <!-- Reading Hobby Details -->
+  <div id="reading-hobby-details" class="hobby-item" style="display: none;">
+    <img src="image copy 3.png" alt="Reading">
+    <p><strong>Reading</strong></p>
+    <p>I enjoy getting lost in fantasy books and comics!</p>
+  </div>
+
+  <!-- Arts and crafts Hobby Details -->
+     <div id="Arts and crafts-hobby-details" class="hobby-item" style="display: none;">
+    <img src="image copy 4.png" alt="Arts and crafts">
+    <p><strong>Arts and crafts</strong></p>
+    <p>I enjoy applying paint and sticking things with glue</p>
+  </div>
+
+  <!-- Watering Plants Hobby Details -->
+     <div id="Watering Plant-hobby-details" class="hobby-item" style="display: none;">
+    <img src="image copy 5.png" alt="Watering Plant">
+    <p><strong>Watering Plant</strong></p>
+    <p> watering plants helps the ecosystem and gives us a relaxing vibration</p>
+  </div>
+  <!-- Instrumental Music Hobby Details -->
+     <div id="Instrumental Music-hobby-details" class="hobby-item" style="display: none;">
+    <img src="image copy 6.png" alt="Instrumental Music">
+    <p><strong>Instrumental Music</strong></p>
+    <p> instrumental music attracts people and gets people's voice more better</p>
+  </div>
+
+  <!-- The JavaScript code -->
+  <script>
+    function showSwimmingHobby() {
+      document.getElementById("swimming-hobby-details").style.display = "block";
+    }
+
+    function showReadingHobby() {
+      document.getElementById("reading-hobby-details").style.display = "block";
+    }
+
+        function showArtsAndCraftsHobby() {
+      document.getElementById("Arts and crafts-hobby-details").style.display = "block";
+    }
+
+    function showWateringPlantsHobby() {
+      document.getElementById("Watering Plant-hobby-details").style.display = "block";
+    }
+
+    function showInstrumentalMusicHobby() {
+      document.getElementById("Instrumental Music-hobby-details").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
